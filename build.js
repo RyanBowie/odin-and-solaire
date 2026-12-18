@@ -34,7 +34,7 @@ function article(e){
   <section class="history" id="cuts-${e.id}"><p class="meta">Production diary &nbsp; / &nbsp; ${e.date}</p>
   <h2>From the first cut to the final frame</h2>
   <div class="picker" aria-label="Select a cut" role="group">${e.history.map((_,i)=>`<button aria-pressed="${!i}" type="button">v${i+1}</button>`).join('')}</div>
-  <div aria-live="polite">${e.history.map(([title,note],i)=>`<section class="cut"><img src="${d}cut-${i+1}.jpg" alt="Episode ${e.id}, version ${i+1}. ${esc(title)}" width="1280" height="720" loading="lazy"><div><p class="meta">Cut 0${i+1} / 0${e.cut}</p><h3>${esc(title)}</h3><p>${esc(note)}</p></div></section>`).join('')}</div>
+  <div aria-live="polite">${e.history.map(([title,note],i)=>`<section class="cut"><img src="${d}cut-${i+1}.jpg" alt="Episode ${e.id}, version ${i+1}. ${esc(title)}" width="1280" height="720" loading="lazy"><div><p class="meta">Cut ${String(i+1).padStart(2,'0')} / ${String(e.cut).padStart(2,'0')}</p><h3>${esc(title)}</h3><p>${esc(note)}</p></div></section>`).join('')}</div>
   </section>
   <section class="models"><h2>How I made it</h2><div class="tools">${e.models.map(([name,id,body])=>`<div><h3>${esc(name)}</h3><code>${esc(id)}</code><p>${esc(body)}</p></div>`).join('')}
   <div><h3>Editing &amp; sound</h3><code>Codex · Python · FFmpeg</code><p>${esc(e.edit)}</p></div></div>

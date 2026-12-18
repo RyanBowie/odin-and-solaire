@@ -16,9 +16,9 @@ start_s	clip	in_s	frames
 53.067	powderV	1.55	219
 60.367	returnV	0	273
 69.467	podV	0	118
-73.400	tallrestV	0	42
-74.800	alarm	0	54
-76.600	riseV	0	146
+73.400	wakeV	0	42
+74.800	clock08	0	54
+76.600	wakeV	1.4	146
 81.467	reset	0	63
 83.567	lapV	0	237
 91.467	slimV	0	120

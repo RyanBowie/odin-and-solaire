@@ -40,3 +40,23 @@ A new profile brought back Solaire’s round eye and short muzzle. I missed the 
 ### [v7 · The door test](cut-7.jpg)
 
 A wider take keeps Solaire’s paw on the bottom panel. Watch him walk from the door to the tree. Those two familiar objects tell you how big he is, even when the camera moves.
+
+### [v8 · The missing backrest](cut-8.jpg)
+
+The chair keeps its tall back when Ryan falls asleep. At 06:30 the clock fills the frame, with Odin tucked away at the far corner of the desk.
+
+### [v9 · A closer look](cut-9.jpg)
+
+The clicks started while Ryan held his fingers over the keys. A close-up made the typing visible, but interrupted the wide shot.
+
+### [v10 · Back to the wide shot](cut-10.jpg)
+
+I brought the moving hands from v7 into the corrected desk scene. The camera stays wide as Ryan starts typing again.
+
+### [v11 · A quieter morning](cut-11.jpg)
+
+I softened the purrs and the four alarm beeps, keeping the clicks between them.
+
+### [v12 · One last listen](cut-12.jpg)
+
+I took another 4 dB off the alarm and purring and lowered Odin’s meow by 4 dB. The picture is identical to v10.

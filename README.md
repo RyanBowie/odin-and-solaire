@@ -8,7 +8,7 @@ Two real cats, one sleeping human and an increasingly unreliable sense of scale.
 
 | Episode | Date | Length | Models | Final cut |
 | --- | --- | --- | --- | --- |
-| [01 · What are cats up to whilst you're sleeping.](episodes/01/) | 2026-12-18 | 1:35 | Kling Image 4.0 · Kling Video 4.5 Preview | v7 |
+| [01 · What are cats up to whilst you're sleeping.](episodes/01/) | 2026-12-18 | 1:35 | Kling Image 4.0 · Kling Video 4.5 Preview | v12 |
 
 ## Character sheets
 
