@@ -1,0 +1,28 @@
+{
+  "series": "Odin & Solaire",
+  "episodes": [
+    {
+      "id": "01",
+      "title": "What are cats up to whilst you're sleeping.",
+      "date": "2026-12-18",
+      "duration": 95.467,
+      "cut": 7,
+      "synopsis": "At 1:30 in the morning, Ryan hits his Codex limit and falls asleep. Then a pigeon taps on the glass. Odin has five hours to sort it out. First he has to wake Solaire.",
+      "models": [
+        ["Kling Image 4.0", "kling-image-v4_0", "I used photographs of my cats and study to establish the characters, the desk and the garden doors. Selected frames from earlier scenes guided later shots."],
+        ["Kling Video 4.5 Preview", "kling-video-v4_5_preview", "I animated the stills in short shots with synchronised sound. For the snow burst, I gave Kling both the starting view and the frame I wanted it to land on."]
+      ],
+      "edit": "I worked with Codex on prompts and revisions. Python generated the score and timed the effects. FFmpeg assembled the 480p shots, added the title and exported the film at 1280 × 720, 30 fps.",
+      "chapters": [[0,"The night shift"],[11.5,"Three taps"],[21.8,"Wake up, Solaire"],[28.8,"The chase"],[40.9,"Snowfall"],[60.367,"Sneaking back"],[74.8,"06:30"]],
+      "history": [
+        ["The first night", "Odin leaves his desk pod to wake Solaire under the tree. The first cut established the route from the desk to the garden and back in 78 seconds."],
+        ["A shared joke", "The cats needed a moment together after the chase. I added the shake and the laugh, then fixed an extra arm at the alarm clock and the glasses Ryan suddenly woke up wearing."],
+        ["A gentler landing", "The cats looked hurt. I softened the landing and took the meows and laughter out of their shared grin. Solaire also learnt to close the door. The snow barely covered anyone."],
+        ["Buried to the chin", "A wingbeat now hides all three in a cloud. Holding on the three little faces for two seconds made the joke readable. A second shot lets the cats climb out before they shake."],
+        ["A pigeon that goes somewhere", "The bird flapped in place between the cats. I gave the shot a final frame with an empty street so the pigeon could fly away."],
+        ["Right face, wrong size", "A new profile brought back Solaire’s round eye and short muzzle. I missed the change in scale. He was suddenly almost as high as the handle. This cut also introduced the episode title."],
+        ["The door test", "A wider take keeps Solaire’s paw on the bottom panel. Watch him walk from the door to the tree. Those two familiar objects tell you how big he is, even when the camera moves."]
+      ]
+    }
+  ]
+}
